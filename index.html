@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zamonaviy portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">Elyorbek</div>
+    <ul class="nav-links">
+      <li><a href="#about">Men haqimda</a></li>
+      <li><a href="#skills">Ko‘nikmalar</a></li>
+      <li><a href="#projects">Loyihalar</a></li>
+      <li><a href="#contact">Bog‘lanish</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <header>
+    <div class="hero-panel">
+      <h1 id="typed">Salom, men Elyorbek</h1>
+      <p id="subtyped">Front-End Dasturchi & Designer</p>
+      <div class="scroll-down">↓</div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="glass-card">
+      <h2>Men haqimda</h2>
+      <p>
+        Men zamonaviy va interaktiv web-saytlar yaratadigan Front-End dasturchiman.
+        Har bir loyiha o‘ziga xos va ko‘zga tashlanadigan uslubda yaratiladi.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+  <h2>Ko‘nikmalar</h2>
+
+  <div class="skill">
+    <div class="skill-title">
+      <span>HTML</span>
+      <span>90%</span>
+    </div>
+    <div class="bar">
+      <div class="progress" style="--level:90%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title">
+      <span>CSS</span>
+      <span>85%</span>
+    </div>
+    <div class="bar">
+      <div class="progress" style="--level:85%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title">
+      <span>JavaScript</span>
+      <span>70%</span>
+    </div>
+    <div class="bar">
+      <div class="progress" style="--level:70%"></div>
+    </div>
+  </div>
+
+  <div class="skill">
+    <div class="skill-title">
+      <span>Responsive Design</span>
+      <span>80%</span>
+    </div>
+    <div class="bar">
+      <div class="progress" style="--level:80%"></div>
+    </div>
+  </div>
+
+</section>
+
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Loyihalar</h2>
+    <div class="projects-container">
+      <div class="project-card" onclick="openModal('Portfolio Website', 'HTML, CSS, JS bilan interaktiv glass portfolio')">
+        <h3>Portfolio Website</h3>
+      </div>
+      <div class="project-card" onclick="openModal('Landing Page', 'Hover va glowing animatsiyalar bilan zamonaviy dizayn')">
+        <h3>Landing Page</h3>
+      </div>
+      <div class="project-card" onclick="openModal('Responsive Blog', 'Har qanday qurilmaga mos, glassmorphic uslub bilan blog')">
+        <h3>Responsive Blog</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="glass-card">
+      <h2>Bog‘lanish</h2>
+      <p>Email: example@gmail.com</p>
+      <p>Telegram: @username</p>
+      <p>Telefon: +998 90 123 45 67</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Elyorbek | Front-End Developer</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
